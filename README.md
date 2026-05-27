@@ -1,4 +1,4 @@
-# Aperta
+![Aperta Agent Logo](banner.png)
 
 **Aperta is an AI-powered Open Source Onboarding Agent that helps developers discover repositories, understand unfamiliar codebases, find beginner-friendly issues, and make their first open-source contribution with confidence.**
 
