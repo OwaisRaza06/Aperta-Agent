@@ -6,7 +6,7 @@ from components.home import home
 from core.session import init_session_state
 
 st.set_page_config(
-    page_title="Open Source Onboarding Agent",
+    page_title="Aperta Agent",
     page_icon="🌱",
     layout="wide",
 )
